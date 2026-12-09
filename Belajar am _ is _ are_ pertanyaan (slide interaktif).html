@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Belajar am / is / are: pertanyaan</title>
+<meta name="claude:search" content="Slide interaktif belajar bahasa Inggris dasar unit 2: membuat pertanyaan dengan am, is, are, kata tanya (where, what, who, how, why) dan jawaban singkat. Ada kolom nama, enam latihan satu kali jawab dengan kunci jawaban, dan tombol kirim nilai lewat WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Lora:ital@1&display=swap">
+<style>
+:root{--bg:#f1f8f7;--card:#fff;--ink:#12302f;--mute:#566f6e;--line:#d0e3e1;--accent:#0f7b7b;--hi:#ffd23f;--ok:#157a4a;--okbg:#dff5e8;--bad:#b3261e;--badbg:#fde4e1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1f1f;--card:#143232;--ink:#e8f5f4;--mute:#9bbcba;--line:#27494a;--accent:#5fd6d0;--ok:#6fe0a2;--okbg:#12382a;--bad:#ff9a92;--badbg:#431c19}}
+:root[data-theme="dark"]{--bg:#0c1f1f;--card:#143232;--ink:#e8f5f4;--mute:#9bbcba;--line:#27494a;--accent:#5fd6d0;--ok:#6fe0a2;--okbg:#12382a;--bad:#ff9a92;--badbg:#431c19}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh;display:flex;flex-direction:column}
+#bar{height:6px;background:var(--line)}#bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+main{flex:1;width:100%;max-width:880px;margin:0 auto;padding:28px 20px 12px}
+.slide{display:none}.slide.on{display:block}
+h1{font-size:clamp(34px,8vw,64px);line-height:1.05;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(25px,5vw,36px);margin:0 0 6px;font-weight:800}
+p{line-height:1.55;font-size:18px;margin:8px 0}
+.mute{color:var(--mute)}
+.hl{background:var(--hi);color:#12302f;padding:0 .25em;border-radius:4px}
+.trio{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.trio b{font-size:clamp(26px,6vw,44px);font-weight:800;padding:4px 16px;border-radius:14px;background:var(--card);border:2px solid var(--line)}
+button,a{font:inherit}
+button{cursor:pointer;color:var(--ink)}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:600;font-size:16px;display:inline-block;text-decoration:none}
+:root:not([data-theme="light"]) .btn,:root:not([data-theme="light"]) th{color:#0c1f1f}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:12px;overflow:hidden;font-size:18px}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--accent);color:#fff}
+.s{display:none;font-weight:600;color:var(--accent)}
+.short .s{display:inline}.short .f{display:none}
+.wrap{overflow-x:auto}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.q{font-size:19px;margin:0 0 10px}
+.blank{display:inline-block;min-width:70px;border-bottom:3px solid var(--ink);text-align:center;font-weight:800}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts button{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:7px 16px;font-size:17px}
+.opts button:hover:not(:disabled){border-color:var(--accent)}
+.opts button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:800}
+.opts button.no{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.opts button:disabled{cursor:default}
+.ex.done .blank{border-color:var(--ok);color:var(--ok)}
+.ex.wrong .blank{border-color:var(--bad);color:var(--bad)}
+.row{display:flex;gap:8px}
+input[type=text]{flex:1;min-width:0;font:inherit;font-size:17px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=text]:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.fb{margin:8px 0 0;font-size:16px}.fb.good{color:var(--ok);font-weight:600}.fb.bad{color:var(--bad)}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:18px}
+.tr{display:block;font-family:'Lora',Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;font-size:13px;line-height:1.4;color:var(--mute);margin-top:3px}
+.key{background:var(--card);border:2px solid var(--accent);border-radius:12px;padding:12px 18px;margin:16px 0}
+.key h3{margin:0 0 6px;font-size:20px}.key ol{margin:0;padding-left:24px;line-height:1.7;font-size:17px}
+.key li.w{color:var(--bad)}.key p{margin:8px 0 0;font-size:15px;color:var(--mute)}
+.score{font-size:clamp(60px,16vw,120px);font-weight:800;line-height:1}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:880px;width:100%;margin:0 auto;padding:10px 20px 18px}
+nav button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:9px 18px;font-weight:600}
+nav button:disabled{opacity:.4;cursor:default}
+nav span{color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+<div id="bar"><i></i></div>
+<main>
+
+<section class="slide on">
+<h1>am / is / are: pertanyaan</h1>
+<p class="mute">Belajar membuat pertanyaan, memakai kata tanya, dan menjawab singkat dalam bahasa Inggris.</p>
+<div class="trio"><b>Am I…?</b><b>Is it…?</b><b>Are you…?</b></div>
+<p style="margin-top:24px"><label for="nm"><b>Nama kamu</b> <span class="mute">(isi dulu untuk mulai)</span></label></p>
+<div class="row" style="max-width:420px"><input type="text" id="nm" placeholder="Tulis namamu di sini" maxlength="40" autocomplete="off"></div>
+<p style="margin-top:20px">Gunakan tombol panah di keyboard, atau tombol di bawah. Di latihan, setiap soal hanya bisa dijawab satu kali dan jawabannya tidak bisa diubah. Kunci jawaban muncul setelah semua soal pada latihan itu terisi.</p>
+</section>
+
+<section class="slide">
+<h2>Membuat pertanyaan</h2>
+<p class="mute">Pindahkan <b>am / is / are</b> ke depan subjek. Klik tombol untuk melihat pertanyaannya.</p>
+<p><button class="btn tog" data-a="Tampilkan pertanyaan" data-b="Tampilkan kalimat biasa">Tampilkan pertanyaan</button></p>
+<div class="wrap"><table class="tbl">
+<tr><th>Subjek</th><th>Bentuk</th></tr>
+<tr><td>I</td><td><span class="f">I am</span><span class="s">Am I…?</span></td></tr>
+<tr><td>he / she / it</td><td><span class="f">he / she / it is</span><span class="s">Is he / she / it…?</span></td></tr>
+<tr><td>we / you / they</td><td><span class="f">we / you / they are</span><span class="s">Are we / you / they…?</span></td></tr>
+</table></div>
+<p>Benar: <span class="hl">Is</span> your mother at home?<span class="tr">Apakah ibumu di rumah?</span></p>
+<p>Salah: <span class="hl">Is at home your mother?</span><span class="tr">Susunan ini tidak dipakai dalam bahasa Inggris.</span></p>
+</section>
+
+<section class="slide">
+<h2>Contoh pertanyaan dan jawaban</h2>
+<p class="mute">Perhatikan kata kerja yang pindah ke depan.</p>
+<div class="chips">
+<div class="chip"><b>Am</b> I late? No, you’re on time.<span class="tr">Apakah saya terlambat? Tidak, kamu tepat waktu.</span></div>
+<div class="chip"><b>Is</b> your mother at home? No, she’s out.<span class="tr">Apakah ibumu di rumah? Tidak, dia keluar.</span></div>
+<div class="chip"><b>Are</b> your parents at home? No, they’re out.<span class="tr">Apakah orang tuamu di rumah? Tidak, mereka keluar.</span></div>
+<div class="chip"><b>Is</b> it cold in your room? Yes, a little.<span class="tr">Apakah kamarmu dingin? Ya, sedikit.</span></div>
+<div class="chip">Your shoes are nice. <b>Are</b> they new?<span class="tr">Sepatumu bagus. Apakah itu baru?</span></div>
+</div>
+</section>
+
+<section class="slide">
+<h2>Kata tanya</h2>
+<p class="mute">Kata tanya diletakkan di paling depan. Klik untuk melihat artinya.</p>
+<p><button class="btn tog" data-a="Tampilkan arti" data-b="Sembunyikan arti">Tampilkan arti</button></p>
+<div class="wrap"><table class="tbl">
+<tr><th>Kata tanya</th><th>Contoh</th></tr>
+<tr><td><span class="f">Where</span><span class="s">Where = di mana</span></td><td>Where is your mother?<span class="tr">Di mana ibumu?</span></td></tr>
+<tr><td><span class="f">What</span><span class="s">What = apa</span></td><td>What colour is your car?<span class="tr">Apa warna mobilmu?</span></td></tr>
+<tr><td><span class="f">Who</span><span class="s">Who = siapa</span></td><td>Who’s that man?<span class="tr">Siapa pria itu?</span></td></tr>
+<tr><td><span class="f">How</span><span class="s">How = bagaimana</span></td><td>How are your parents?<span class="tr">Bagaimana kabar orang tuamu?</span></td></tr>
+<tr><td><span class="f">Why</span><span class="s">Why = kenapa</span></td><td>Why is it so expensive?<span class="tr">Kenapa mahal sekali?</span></td></tr>
+</table></div>
+<p class="mute">Bentuk singkat: <b>what’s</b> = what is, <b>who’s</b> = who is, <b>how’s</b> = how is, <b>where’s</b> = where is.</p>
+</section>
+
+<section class="slide">
+<h2>Contoh dengan kata tanya</h2>
+<div class="chips">
+<div class="chip">Where <b>are</b> you from? Canada.<span class="tr">Kamu berasal dari mana? Kanada.</span></div>
+<div class="chip">How old <b>is</b> Joe? He’s 24.<span class="tr">Berapa umur Joe? Dia 24 tahun.</span></div>
+<div class="chip">How much <b>are</b> they?<span class="tr">Berapa harganya?</span></div>
+<div class="chip">What<b>’s</b> the time?<span class="tr">Jam berapa sekarang?</span></div>
+<div class="chip">Where<b>’s</b> Lucy?<span class="tr">Di mana Lucy?</span></div>
+<div class="chip">How<b>’s</b> your father?<span class="tr">Bagaimana kabar ayahmu?</span></div>
+</div>
+</section>
+
+<section class="slide">
+<h2>Jawaban singkat</h2>
+<p class="mute">Jawab dengan Yes atau No, lalu am / is / are. Klik untuk melihat bentuk negatif.</p>
+<p><button class="btn tog" data-a="Tampilkan jawaban No" data-b="Tampilkan jawaban Yes">Tampilkan jawaban No</button></p>
+<div class="wrap"><table class="tbl">
+<tr><th>Subjek</th><th>Jawaban</th></tr>
+<tr><td>I</td><td><span class="f">Yes, I am.</span><span class="s">No, I’m not.</span></td></tr>
+<tr><td>he / she / it</td><td><span class="f">Yes, he / she / it is.</span><span class="s">No, he’s not / he isn’t.</span></td></tr>
+<tr><td>we / you / they</td><td><span class="f">Yes, we / you / they are.</span><span class="s">No, they’re not / they aren’t.</span></td></tr>
+</table></div>
+<p>Are you tired? <span class="hl">Yes, I am.</span><span class="tr">Apakah kamu lelah? Ya.</span></p>
+<p>Is your friend English? <span class="hl">Yes, he is.</span><span class="tr">Apakah temanmu orang Inggris? Ya.</span></p>
+<p>Are you hungry? <span class="hl">No, I’m not.</span><span class="tr">Apakah kamu lapar? Tidak.</span></p>
+<p class="mute">Jangan: <b>Yes, I’m.</b> Pakai <b>Yes, I am.</b></p>
+</section>
+
+<section class="slide ex-slide" data-id="1">
+<h2>Latihan 1: Am, is, atau are</h2>
+<p class="mute">Pilih kata yang melengkapi pertanyaan.</p>
+<div class="list"></div>
+</section>
+
+<section class="slide ex-slide" data-id="2">
+<h2>Latihan 2: Pilih jawaban yang cocok</h2>
+<p class="mute">Pilih jawaban yang tepat untuk pertanyaan.</p>
+<div class="list"></div>
+</section>
+
+<section class="slide ex-slide" data-id="3">
+<h2>Latihan 3: Susun pertanyaan</h2>
+<p class="mute">Susun kata-kata menjadi pertanyaan. Ketik lalu tekan Cek atau Enter.</p>
+<div class="list"></div>
+</section>
+
+<section class="slide ex-slide" data-id="4">
+<h2>Latihan 4: Kata tanya</h2>
+<p class="mute">Pilih kata tanya yang cocok dengan balasannya.</p>
+<div class="list"></div>
+</section>
+
+<section class="slide ex-slide" data-id="5">
+<h2>Latihan 5: Tulis pertanyaannya</h2>
+<p class="mute">Tulis pertanyaan untuk Paul. Balasannya ditampilkan sebagai petunjuk.</p>
+<div class="list"></div>
+</section>
+
+<section class="slide ex-slide" data-id="6">
+<h2>Latihan 6: Jawaban singkat</h2>
+<p class="mute">Jawab dengan benar tentang dirimu. Contoh: Yes, I am. / No, I’m not.</p>
+<div class="list"></div>
+</section>
+
+<section class="slide" id="end">
+<h2>Hasil kamu</h2>
+<div class="score"><span id="sc">0</span><span class="mute" style="font-size:.4em"> / <span id="tt">0</span></span></div>
+<p id="msg" class="mute"></p>
+<p><button class="btn" id="reset">Ulangi semua latihan</button></p>
+<p id="who" class="mute"></p>
+<p><a class="btn" id="wa" href="https://wa.me/6281291042989" target="_blank" rel="noopener">Kirim nilai lewat WhatsApp</a></p>
+<p class="mute" style="font-size:15px">Tombol ini membuka WhatsApp dengan pesan yang sudah terisi. Tekan kirim di WhatsApp untuk mengirimnya.</p>
+</section>
+
+</main>
+<nav><button id="prev">Sebelumnya</button><span id="pg"></span><button id="next">Berikutnya</button></nav>
+
+<script>
+var A3=["Am","Is","Are"],H='Belum tepat. Taruh is/are (atau kata tanya) di depan, lalu subjeknya.';
+var D={
+1:[["___ your mother at home?",A3,1],["___ your parents well?",A3,2],["___ I late?",A3,0],["___ the shops open today?",A3,2],["___ it cold in your room?",A3,1],["___ you hungry?",A3,2]],
+2:[["Where’s the camera? → ___",["In your bag.","London.","Very well."],0],["Is your car blue? → ___",["No, it’s black.","No, I’m not.","My sister."],0],["Is Kate from London? → ___",["No, she’s American.","Yes, you are.","Black."],0],["Am I late? → ___",["No, I’m not.","Yes, you are.","In your bag."],1],["Where’s Amy from? → ___",["Very well.","My sister.","London."],2],["What colour is your bag? → ___",["Black.","In your bag.","No, it’s black."],0],["Are you hungry? → ___",["No, I’m not.","Black.","London."],0],["How is George? → ___",["London.","Very well.","My sister."],1],["Who’s that woman? → ___",["My sister.","Black.","No, she’s American."],0]],
+4:[["___ are your parents?",["What","Where","How"],2,"Balasan: They’re very well."],["___ is the bus stop?",["Where","Who","How"],0,"Balasan: At the end of the street."],["___ old are your children?",["Who","How","Where"],1,"Balasan: Five, six and ten."],["___ much are these oranges?",["How","What","Where"],0,"Balasan: £1.50 a kilo."],["___ is your favourite sport?",["Who","How","What"],2,"Balasan: Skiing."],["___ is the man in this photo?",["Who","Where","What"],0,"Balasan: That’s my father."],["___ colour are your new shoes?",["How","What","Who"],1,"Balasan: Black."]]
+};
+var YN="^(yes, i am|no, i'm not|no, i am not)$";
+var T={
+3:[["(is / at home / your mother)",["is your mother at home"],H,"Is ...?","Is your mother at home?"],["(your parents / are / well)",["are your parents well"],H,"Are ...?","Are your parents well?"],["(interesting / is / your job)",["is your job interesting"],H,"Is ...?","Is your job interesting?"],["(the shops / are / open today)",["are the shops open today"],H,"Are ...?","Are the shops open today?"],["(from / where / you / are)",["where are you from"],H,"Where ...?","Where are you from?"],["(interested in sport / you / are)",["are you interested in sport"],H,"Are ...?","Are you interested in sport?"],["(is / near here / the station)",["is the station near here"],H,"Is ...?","Is the station near here?"],["(at school / are / your children)",["are your children at school"],H,"Are ...?","Are your children at school?"],["(you / are / late / why)",["why are you late"],H,"Why ...?","Why are you late?"]],
+5:[["(name?)  Paul: “Paul.”",["what's your name","what is your name"],H,"What ...?","What’s your name?"],["(American?)  Paul: “No, I’m Australian.”",["are you american"],H,"Are ...?","Are you American?"],["(how old?)  Paul: “I’m 30.”",["how old are you"],H,"How ...?","How old are you?"],["(a teacher?)  Paul: “No, I’m a lawyer.”",["are you a teacher"],H,"Are ...?","Are you a teacher?"],["(married?)  Paul: “Yes, I am.”",["are you married"],H,"Are ...?","Are you married?"],["(wife a lawyer?)  Paul: “No, she’s a designer.”",["is your wife a lawyer"],H,"Is ...?","Is your wife a lawyer?"],["(from?)  Paul: “She’s Italian.”",["where is she from","where's she from"],H,"Where ...?","Where is she from?"],["(her name?)  Paul: “Anna.”",["what's her name","what is her name"],H,"What ...?","What’s her name?"],["(how old?)  Paul: “She’s 27.”",["how old is she"],H,"How ...?","How old is she?"]],
+6:[["Are you married?",YN,"Mulai dengan Yes, I am. atau No, I’m not.","Yes, I am.","Yes, I am. / No, I’m not."],["Are you thirsty?",YN,"Mulai dengan Yes, I am. atau No, I’m not.","No, I'm not.","Yes, I am. / No, I’m not."],["Is it cold today?","^(yes, it is|no, it isn't|no, it's not|no, it is not)$","Pakai it: Yes, it is. / No, it isn’t.","Yes, it is.","Yes, it is. / No, it isn’t."],["Are your hands cold?","^(yes, they are|no, they aren't|no, they're not|no, they are not)$","Pakai they: Yes, they are. / No, they aren’t.","Yes, they are.","Yes, they are. / No, they aren’t."],["Is it dark now?","^(yes, it is|no, it isn't|no, it's not|no, it is not)$","Pakai it: Yes, it is. / No, it isn’t.","No, it isn't.","Yes, it is. / No, it isn’t."],["Are you a teacher?",YN,"Mulai dengan Yes, I am. atau No, I’m not.","No, I'm not.","Yes, I am. / No, I’m not."]]
+};
+function nz(v){return v.toLowerCase().replace(/[’‘`]/g,"'").replace(/\s+/g,' ').replace(/[.!?]+$/,'').trim();}
+function mk(t,c){var e=document.createElement(t);if(c)e.className=c;return e;}
+var slides=[].slice.call(document.querySelectorAll('.slide')),cur=0,score=0,total=0;
+function build(){
+ total=0;score=0;document.querySelectorAll('.key').forEach(function(k){k.remove()});
+ document.querySelectorAll('.ex-slide').forEach(function(s){
+  var id=s.dataset.id,l=s.querySelector('.list'),mc=!!D[id];l.innerHTML='';
+  (mc?D[id]:T[id]).forEach(function(it){
+   total++;
+   var ex=mk('div','ex'),q=mk('p','q');
+   if(mc){
+    q.innerHTML=it[0].replace('___','<span class="blank">&nbsp;&nbsp;&nbsp;</span>');
+    if(it[3]){var r=mk('span','tr');r.textContent=it[3];q.appendChild(r);}
+    ex.dataset.key=it[0].replace('___',it[1][it[2]]);
+    var o=mk('div','opts');
+    it[1].forEach(function(txt,i){var b=mk('button');b.textContent=txt;b.onclick=function(){
+     ex.classList.add('done');ex.querySelector('.blank').textContent=txt;
+     o.querySelectorAll('button').forEach(function(x){x.disabled=true});
+     if(i===it[2]){b.className='ok';score++;}else{b.className='no';ex.classList.add('wrong');}
+     upd();fin(ex);};o.appendChild(b);});
+    ex.appendChild(q);ex.appendChild(o);
+   }else{
+    q.textContent=it[0];ex.dataset.key=it[4];
+    var row=mk('div','row'),inp=mk('input'),b=mk('button','btn'),fb=mk('p','fb');
+    inp.type='text';inp.placeholder=it[3];inp.setAttribute('autocomplete','off');inp.setAttribute('aria-label',it[0]);b.textContent='Cek';
+    var chk=function(){
+     if(ex.classList.contains('done')||!inp.value.trim())return;
+     ex.classList.add('done');inp.disabled=true;b.disabled=true;
+     var n=nz(inp.value),good=typeof it[1]==='string'?new RegExp(it[1]).test(n):it[1].indexOf(n)>-1;
+     if(good){fb.className='fb good';fb.textContent='Benar!';score++;}
+     else{ex.classList.add('wrong');fb.className='fb bad';fb.textContent=it[2];}
+     upd();fin(ex);};
+    b.onclick=chk;inp.onkeydown=function(e){if(e.key==='Enter')chk();};
+    row.appendChild(inp);row.appendChild(b);ex.appendChild(q);ex.appendChild(row);ex.appendChild(fb);
+   }
+   l.appendChild(ex);
+  });
+ });
+ upd();
+}
+function fin(ex){
+ var s=ex.closest('.slide'),all=s.querySelectorAll('.ex');
+ if(s.querySelectorAll('.ex.done').length!==all.length||s.querySelector('.key'))return;
+ var k=mk('div','key'),h=mk('h3');h.textContent='Kunci jawaban';k.appendChild(h);
+ var ol=mk('ol');
+ all.forEach(function(e){var li=mk('li',e.classList.contains('wrong')?'w':'');li.textContent=e.dataset.key;ol.appendChild(li);});
+ k.appendChild(ol);
+ var p=mk('p');p.textContent='Benar '+(all.length-s.querySelectorAll('.ex.wrong').length)+' dari '+all.length+'. Jawaban yang salah ditandai merah.';k.appendChild(p);s.appendChild(k);
+}
+function upd(){
+ var nm=(document.getElementById('nm').value||'').trim(),an=document.querySelectorAll('.ex.done').length;
+ document.getElementById('who').textContent='Nama: '+(nm||'(belum diisi)');
+ document.getElementById('wa').href='https://wa.me/6281291042989?text='+encodeURIComponent('Halo, ini hasil latihan am/is/are (pertanyaan).\nNama: '+nm+'\nNilai: '+score+' benar dari '+total+' soal ('+Math.round(total?score*100/total:0)+'%)\nSoal terjawab: '+an+' dari '+total);
+ document.getElementById('sc').textContent=score;document.getElementById('tt').textContent=total;
+ var r=total?score/total:0;
+ document.getElementById('msg').textContent=r===1?'Sempurna! Semua jawaban benar.':r>=.7?'Bagus! Coba ulangi untuk mendapat nilai penuh.':'Ayo ulangi bagian materi, lalu coba lagi.';
+}
+function nameOk(){return document.getElementById('nm').value.trim().length>0;}
+function go(n){
+ if(cur===0&&n>0&&!nameOk()){document.getElementById('nm').focus();return;}
+ cur=Math.max(0,Math.min(slides.length-1,n));
+ slides.forEach(function(s,i){s.classList.toggle('on',i===cur)});
+ document.querySelector('#bar i').style.width=(cur/(slides.length-1)*100)+'%';
+ document.getElementById('pg').textContent=(cur+1)+' / '+slides.length;
+ document.getElementById('prev').disabled=cur===0;
+ document.getElementById('next').disabled=cur===slides.length-1||(cur===0&&!nameOk());
+ window.scrollTo(0,0);
+}
+document.getElementById('nm').oninput=function(){document.getElementById('next').disabled=!nameOk();upd();};
+document.getElementById('prev').onclick=function(){go(cur-1)};
+document.getElementById('next').onclick=function(){go(cur+1)};
+document.getElementById('reset').onclick=function(){build();go(0)};
+document.querySelectorAll('.tog').forEach(function(b){b.onclick=function(){
+ var t=b.closest('.slide').querySelector('.tbl');t.classList.toggle('short');
+ b.textContent=t.classList.contains('short')?b.dataset.b:b.dataset.a;};});
+document.addEventListener('keydown',function(e){if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);});
+build();go(0);
+</script>
+</body>
+</html>
